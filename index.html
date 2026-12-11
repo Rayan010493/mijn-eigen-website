@@ -2,78 +2,98 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mijn website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mijn Website</title>
 
-    <style>
-        body {
-            margin: 0;
-            background: #313338;
-            color: white;
-            font-family: Arial, sans-serif;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        header {
-            background: #232428;
-            padding: 20px;
-            text-align: center;
-            font-size: 24px;
-            font-weight: bold;
-        }
+body {
+    margin: 0;
+    background: #313338;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    min-height: 100vh;
+}
 
-        main {
-            text-align: center;
-            padding: 80px 20px;
-        }
+.sidebar {
+    width: 220px;
+    background: #2b2d31;
+    padding: 20px;
+}
 
-        h1 {
-            font-size: 40px;
-        }
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
 
-        p {
-            color: #b5bac1;
-            font-size: 18px;
-        }
+.nav {
+    display: block;
+    padding: 13px;
+    background: #404249;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
 
-        button {
-            background: #5865f2;
-            color: white;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 8px;
-            font-size: 17px;
-            cursor: pointer;
-        }
+.nav:hover {
+    background: #5865f2;
+}
 
-        button:hover {
-            background: #4752c4;
-        }
+main {
+    flex: 1;
+    text-align: center;
+    padding: 80px 20px;
+}
 
-        #bericht {
-            color: #23a559;
-            margin-top: 20px;
-        }
-    </style>
+h1 {
+    font-size: 42px;
+}
+
+p {
+    color: #b5bac1;
+    font-size: 18px;
+}
+
+button {
+    background: #5865f2;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#bericht {
+    color: #23a559;
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        💜 Mijn Website
-    </header>
+<aside class="sidebar">
+    <div class="logo">💜 Mijn Website</div>
 
-    <main>
-        <h1>Welkom op mijn website!</h1>
+    <a class="nav" href="index.html">🏠 Home</a>
+</aside>
 
-        <p>Dit is mijn eigen plekje op het internet.</p>
+<main>
+    <h1>Welkom op mijn website!</h1>
 
-        <button onclick="document.getElementById('bericht').innerHTML = '🎉 Bedankt voor je bezoek!'">
-            Klik hier!
-        </button>
+    <p>Welkom op mijn eigen plekje op het internet.</p>
 
-        <p id="bericht"></p>
-    </main>
+    <button onclick="document.getElementById('bericht').innerHTML = '🎉 Bedankt voor je bezoek!'">
+        Klik hier!
+    </button>
+
+    <p id="bericht"></p>
+</main>
 
 </body>
 </html>
