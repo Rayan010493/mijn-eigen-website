@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mijn Website</title>
+<title>Rayan's Community</title>
 
 <style>
 * {
@@ -13,7 +13,7 @@
 
 body {
     margin: 0;
-    background: #313338;
+    background: #171717;
     color: white;
     font-family: Arial, sans-serif;
     display: flex;
@@ -22,7 +22,7 @@ body {
 
 .sidebar {
     width: 220px;
-    background: #2b2d31;
+    background: #111111;
     padding: 20px;
 }
 
@@ -30,19 +30,17 @@ body {
     font-size: 22px;
     font-weight: bold;
     margin-bottom: 35px;
+    color: #ef4444;
 }
 
 .nav {
     display: block;
     padding: 13px;
-    background: #404249;
+    background: #292929;
     color: white;
     text-decoration: none;
     border-radius: 8px;
-}
-
-.nav:hover {
-    background: #5865f2;
+    border-left: 4px solid #dc2626;
 }
 
 main {
@@ -53,24 +51,30 @@ main {
 
 h1 {
     font-size: 42px;
+    color: #ef4444;
 }
 
 p {
-    color: #b5bac1;
+    color: #cccccc;
     font-size: 18px;
 }
 
 button {
-    background: #5865f2;
+    background: #dc2626;
     color: white;
     border: none;
     padding: 14px 25px;
     border-radius: 8px;
     cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #991b1b;
 }
 
 #bericht {
-    color: #23a559;
+    color: #ef4444;
 }
 </style>
 </head>
@@ -78,18 +82,17 @@ button {
 <body>
 
 <aside class="sidebar">
-    <div class="logo">💜 Mijn Website</div>
-
+    <div class="logo">❤️ Rayan's Community</div>
     <a class="nav" href="index.html">🏠 Home</a>
 </aside>
 
 <main>
-    <h1>Welkom op mijn website!</h1>
+    <h1>Welcome to Rayan's Community!</h1>
 
-    <p>Welkom op mijn eigen plekje op het internet.</p>
+    <p>Welkom op mijn eigen community website!</p>
 
-    <button onclick="document.getElementById('bericht').innerHTML = '🎉 Bedankt voor je bezoek!'">
-        Klik hier!
+    <button onclick="document.getElementById('bericht').innerHTML = '❤️ Bedankt voor je bezoek!'">
+        Ontdek de community
     </button>
 
     <p id="bericht"></p>
