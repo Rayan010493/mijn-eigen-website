@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mijn eigen website</title>
+
+    <style>
+        body {
+            background: #111827;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welkom op mijn website!</h1>
+
+    <p>Dit is mijn allereerste eigen website.</p>
+
+    <button onclick="alert('Welkom op mijn website!')">
+        Klik hier!
+    </button>
+
+</body>
+</html>
